@@ -30,8 +30,8 @@ LAYOUT = json.loads((ROOT / ".github/skills/agnos-init/assets/layout.json").read
 FOLDER = LAYOUT["folder"]
 STATE = f"{FOLDER}/{LAYOUT['sessionState']}"
 LOG = f"{FOLDER}/{LAYOUT['metricsLog']}"
-# RQ-INI-015 / DEC-TRC-045: the row is checked against the pattern agnos-perf-center reads it with.
-sys.path.insert(0, str(ROOT / ".github/skills/agnos-perf-center/scripts"))
+# RQ-INI-015 / DEC-TRC-045: the row is checked against the pattern agnos-graph's history reads it with.
+sys.path.insert(0, str(ROOT / ".github/skills/agnos-graph/scripts"))
 from history import FRICTION_ROW_RE  # noqa: E402
 LOG_HEADER = b"".join((ROOT / LOG).read_bytes().splitlines(keepends=True)[:4]).replace(b"\r\n", b"\n")
 HOST_PLATFORM = {"Windows": "windows", "Linux": "linux", "Darwin": "macos"}[platform.system()]
