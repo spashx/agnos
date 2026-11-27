@@ -837,7 +837,6 @@ DEC-WEB-006|48-51||The build writes a folder; publishing stays with the owner
 DEC-WEB-007|52-57||A ratio token for the screenshot frames, checked at build
 DEC-WEB-008|58-64||Link addresses declared once in `assets/site.json`
 @agnos-process/3.plan/CHECKPOINT-2026-11-22-TRC.md
-@agnos-process/3.plan/CHECKPOINT-2026-11-23-TRC.md
 @agnos-process/3.plan/PLAN-AGT-001-agent-entry-points.md
 PLAN-AGT-001|1-79||Agent entry points
 TASK-AGT-001|14-31|Done|AGENTS.md and CLAUDE.md skill alignment
